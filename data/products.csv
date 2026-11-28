@@ -1,4 +1,4 @@
-id,name,price,points,sales_count
+product_id,name,price,points,sales_count
 1,Espresso,2.00,0,0
 2,Double Espresso,2.80,0,0
 3,Ristretto,1.53,0,0

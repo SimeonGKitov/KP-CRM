@@ -1,4 +1,4 @@
-id,name,visits,experimental_index,feedback_status
+user_id,name,visits,experimental_index,feedback_status
 1,Ivan Petrov,0,0.00,Pending
 2,Maria Georgieva,0,0.00,Pending
 3,Georgi Dimitrov,0,0.00,Pending
