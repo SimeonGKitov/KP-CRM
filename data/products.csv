@@ -1,0 +1,51 @@
+id,name,price,points,sales_count
+1,Espresso,2.00,0,0
+2,Double Espresso,2.80,0,0
+3,Ristretto,1.53,0,0
+4,Lungo,1.53,0,0
+5,Long Black,2.80,0,0
+6,Piccolo Latte,2.80,0,0
+7,Cappuccino,3.30,0,0
+8,Flat White,3.50,0,0
+9,Latte,3.50,0,0
+10,Grande Latte,4.00,0,0
+11,Filter Coffee V60,5.00,0,0
+12,Espresso Ethiopia Chelbesa,2.50,0,0
+13,Cappuccino Ethiopia Chelbesa,3.80,0,0
+14,Flat White Ethiopia Chelbesa,4.00,0,0
+15,Mocha,4.00,0,0
+16,Maple Latte,4.00,0,0
+17,Cinnamon Roll Latte,5.80,0,0
+18,Matcha Latte,3.50,0,0
+19,Masala Chai Latte,3.50,0,0
+20,Dirty Chai Latte,4.00,0,0
+21,Hot Chocolate,3.30,0,0
+22,Herbal Tea,2.50,0,0
+23,Green Tea,3.00,0,0
+24,Black Tea,3.00,0,0
+25,Fruit Tea,3.00,0,0
+26,Iced Latte,3.50,0,0
+27,Iced Flat White,4.20,0,0
+28,White Frappe,2.56,0,0
+29,Fresh Orange Juice,3.50,0,0
+30,Fresh Grapefruit Juice,4.80,0,0
+31,Fresh Orange Grapefruit Mix,4.80,0,0
+32,Dragon Fruit Smoothie,5.00,0,0
+33,Matcha Smoothie,5.00,0,0
+34,Mango Sunshine Smoothie,5.00,0,0
+35,Mineral Water Bankya,1.00,0,0
+36,Banana Bread,2.50,0,0
+37,Pastel de Nata,2.10,0,0
+38,Triple Chocolate Cookie,2.60,0,0
+39,Caramel Pecan Cookie,2.60,0,0
+40,Blueberry Muffin,3.20,0,0
+41,Lemon Muffin,3.20,0,0
+42,Chocolate Donut,2.60,0,0
+43,Gluten-Free Brownie,3.60,0,0
+44,Tiramisu,4.30,0,0
+45,Strawberry Cheesecake,4.60,0,0
+46,Garash Cake,5.20,0,0
+47,Biscoff Cheesecake,5.30,0,0
+48,Ham and Cheese Toast,4.00,0,0
+49,Wild Granola Bowl,7.50,0,0
+50,Avocado Toast,9.50,0,0
