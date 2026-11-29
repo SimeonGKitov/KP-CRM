@@ -88,8 +88,6 @@ void load_users(const char *filename)
 
     fclose(file);
 }
-
-
 void load_products(const char *filename) 
 {
     FILE *file = fopen(filename, "r");
@@ -133,8 +131,6 @@ void load_products(const char *filename)
 
     fclose(file);
 }
-
-
 void load_orders(const char *filename) 
 {
     FILE *file = fopen(filename, "r");
@@ -177,6 +173,71 @@ void load_orders(const char *filename)
 
     fclose(file);
 }
+
+
+void save_orders(const char *filename)
+{
+    FILE *file = fopen(filename, "w");
+    if (file == NULL) {
+        printf("Грешка при записване на %s\n", filename);
+        return;
+    }
+
+    fprintf(file, "order_id,user_id,product_id,feedback\n");
+    for (int i = 0; i < order_count; i++) {
+        fprintf(file, "%d,%d,%d,%s\n",
+                orders[i].order_id,
+                orders[i].user_id,
+                orders[i].product_id,
+                orders[i].feedback);
+    }
+
+    fclose(file);
+}
+void save_products(const char *filename)
+{
+    FILE *file = fopen(filename, "w");
+    if (file == NULL) {
+        printf("Грешка при записване на %s\n", filename);
+        return;
+    }
+
+    fprintf(file, "id,name,price,points,sales_count\n");
+    for (int i = 0; i < product_count; i++) {
+        fprintf(file, "%d,%s,%.2f,%d,%d\n",
+                products[i].product_id,
+                products[i].name,
+                products[i].price,
+                products[i].points,
+                products[i].sales_count);
+    }
+
+    fclose(file);
+}
+void save_users(const char *filename)
+{
+    FILE *file = fopen(filename, "w");
+    if (file == NULL) {
+        printf("Грешка при записване на %s\n", filename);
+        return;
+    }
+
+    fprintf(file, "id,name,visits,experimental_index,feedback_status\n");
+    for (int i = 0; i < user_count; i++) {
+        fprintf(file, "%d,%s,%d,%.2f,%s\n",
+                users[i].user_id,
+                users[i].name,
+                users[i].visits,
+                users[i].experimental_index,
+                users[i].feedback_status);
+    }
+
+    fclose(file);
+}
+
+
+
+
 
 int main() 
 {
