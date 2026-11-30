@@ -4,7 +4,7 @@ order_id,user_id,product_id,feedback
 2,2,18,Liked
 3,3,7,Disliked
 4,4,26,Liked
-4,4,45,Pending
+4,4,45,Liked
 5,1,1,Liked
 6,5,8,Liked
 7,6,50,Pending
@@ -24,3 +24,4 @@ order_id,user_id,product_id,feedback
 17,13,27,Pending
 17,13,40,Pending
 18,14,19,Liked
+19,21,4,Pending

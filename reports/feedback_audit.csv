@@ -1,0 +1,26 @@
+order_id,user_id,user_name,product_id,product_name,feedback
+1,1,Ivan Petrov,1,Espresso,Liked
+1,1,Ivan Petrov,36,Banana Bread,Liked
+2,2,Maria Georgieva,18,Matcha Latte,Liked
+3,3,Georgi Dimitrov,7,Cappuccino,Disliked
+4,4,Elena Nikolova,26,Iced Latte,Liked
+4,4,Elena Nikolova,45,Strawberry Cheesecake,Liked
+5,1,Ivan Petrov,1,Espresso,Liked
+6,5,Dimitar Stoyanov,8,Flat White,Liked
+7,6,Petya Koleva,50,Avocado Toast,Pending
+7,6,Petya Koleva,29,Fresh Orange Juice,Pending
+8,2,Maria Georgieva,26,Iced Latte,Liked
+9,7,Nikolay Todorov,2,Double Espresso,Liked
+10,8,Desislava Ivanova,17,Cinnamon Roll Latte,Pending
+10,8,Desislava Ivanova,38,Triple Chocolate Cookie,Liked
+11,1,Ivan Petrov,1,Espresso,Pending
+12,9,Aleksandar Vasilev,11,Filter Coffee V60,Liked
+13,10,Viktoria Hristova,32,Dragon Fruit Smoothie,Pending
+14,11,Stefan Marinov,1,Espresso,Liked
+14,11,Stefan Marinov,37,Pastel de Nata,Liked
+15,2,Maria Georgieva,32,Dragon Fruit Smoothie,Pending
+15,2,Maria Georgieva,45,Strawberry Cheesecake,Pending
+16,12,Ralitsa Popova,44,Tiramisu,Disliked
+17,13,Martin Kostov,27,Iced Flat White,Pending
+17,13,Martin Kostov,40,Blueberry Muffin,Pending
+18,14,Simona Angelova,19,Masala Chai Latte,Liked
