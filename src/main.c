@@ -3,7 +3,7 @@
 #include <string.h>
 #include <windows.h>
 #include <locale.h>
-
+#include <stdbool.h>
 
 #define MAX_USERS 100
 #define MAX_PRODUCTS 100
@@ -739,7 +739,7 @@ int main()
     recalculate_stats();
 
     int choice;
-    while (1)
+    while (true)
     {
         printf("\n=== KP-CRM MENU ===\n");
         printf("1. Нов клиент\n");
